@@ -1,0 +1,25 @@
+name: Submit Community AOT Profile
+description: Share an anonymous .licourprofile.json exported from Licour
+title: "[Profile] <Game / Module Name>"
+labels: ["community-profile"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping other Apple Silicon gamers warm-start games faster!
+        Only paste anonymous `.licourprofile.json` data exported from Licour (no game binaries, no paths, no personal info).
+  - type: input
+    id: game
+    attributes:
+      label: Game Name
+      placeholder: "e.g., Marvel's Spider-Man Remastered"
+    validations:
+      required: true
+  - type: textarea
+    id: profile_json
+    attributes:
+      label: Profile JSON (.licourprofile.json)
+      description: Paste the contents of the exported `.licourprofile.json` file (or attach it as a file).
+      render: json
+    validations:
+      required: true
